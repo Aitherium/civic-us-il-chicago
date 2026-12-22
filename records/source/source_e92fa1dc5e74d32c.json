@@ -1,7 +1,8 @@
 {
+  "content_hash": "sha256:39324977955275b341a9b68a99ccf291839576ad5aa2d20593b0a94c35e906e9",
   "generation": {
     "at": "2026-11-09",
-    "content_hash": "sha256:d3c5012646405cbaa54a948bc7db67931d38c305e2a332f62c19e807345eb115",
+    "content_hash": "sha256:0538941b8080e78c9330c9ebea73472b44a2aee36f2466b90f22879fc863749a",
     "generator": "civic_repo_gen/0.1.0",
     "source_snapshot": {
       "boundaries": "2026-11-09",
@@ -10,10 +11,11 @@
       "units": "2026-11-09"
     }
   },
-  "http_status": 0,
+  "http_status": 200,
   "id": "source:e92fa1dc5e74d32c",
   "jurisdiction": "",
   "kind": "source",
+  "last_modified": "Tue, 22 Dec 2026 03:29:06 GMT",
   "license": "CC0-1.0",
   "media_type": "html",
   "note": "not fetched by the generator; tools/verify.py fetches it",
@@ -32,9 +34,9 @@
       }
     ],
     "validated": {
-      "at": "2026-11-09",
-      "by": "civic_repo_gen/0.1.0",
-      "method": "generated-official"
+      "at": "2026-12-22",
+      "by": "civic-verify-bot",
+      "method": "source-fetched"
     },
     "vouches": []
   },
